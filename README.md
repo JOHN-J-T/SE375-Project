@@ -183,9 +183,12 @@ The alternative hypothesis states that the factor effect does not equal zero.
 At a significance level of (\alpha=0.05):
 
 Factor	F-value	P-value	Decision
-Hook Position (A)	107.30	(6.52\times10^{-6})	Reject (H_0)
-Stop Angle (B)	92.65	(1.13\times10^{-5})	Reject (H_0)
-Tension Pin (C)	2075.71	(5.95\times10^{-11})	Reject (H_0)
+| Factor | F-value | P-value | Decision |
+|---|---:|---:|---|
+| Hook Position (A) | 107.30 | \(6.52\times10^{-6}\) | Reject \(H_0\) |
+| Stop Angle (B) | 92.65 | \(1.13\times10^{-5}\) | Reject \(H_0\) |
+| Tension Pin (C) | 2075.71 | \(5.95\times10^{-11}\) | Reject \(H_0\) |
+
 All three p-values were below 0.05. Therefore, Hook Position, Stop Angle, and Tension Pin each had a statistically significant effect on launch distance.
 
 Tension Pin had the largest F-value, providing the strongest statistical evidence of an effect.
@@ -268,8 +271,16 @@ Therefore, Tension Pin should be prioritized in the targeting phase. A follow-up
 
 ## Retesting Results
 
-Appendix: R Code
-R
+Following the screening phase, the group utilized the results of the linear regression and ANOVA to guide factor selection during the targeting phase. All three estimated factor effects were statistically significant at a significance level of 0.05. The tension pin demonstrated the largest estimated effect on projectile distance at 82.83 inches, accounting for approximately 90.89% of the total observed variation. Hook position and stop angle demonstrated smaller estimated effects of 18.83 inches and 17.50 inches, respectively.
+
+Based on these findings, the group selected tension pin #1, stop angle #4, and hook position #2. The tension pin was maintained at a fixed setting due to its substantial estimated influence on projectile distance, while intermediate settings for hook position and stop angle were selected to make smaller adjustments to the projectile's travel distance.
+
+The selected treatment combination successfully produced a distance of approximately 95 inches across three trials, demonstrating preliminary evidence of accuracy, precision, and repeatability. These results demonstrate the practical usefulness of the fractional factorial screening experiment in guiding factor selection during the targeting phase.
+
+Although the fractional factorial design contained confounded effects and did not directly predict the performance of intermediate factor settings, the statistical analysis provided a foundation for informed engineering judgment. Subsequent experimental trials supported the effectiveness of the selected configuration.
+
+## Appendix: R Code
+
 # Linear regression
 model <- lm(Distance ~ A + B + C, data = df_effects)
 summary(model)
