@@ -142,3 +142,157 @@ The average launch distance for each factor combination will be calculated and c
 | 11 | a | #1 | #6 | #4 | 77 in |
 | 12 | c | #5 | #6 | #1 | 139 in |
 
+<img width="805" height="502" alt="Screenshot 2026-12-07 101522" src="https://github.com/user-attachments/assets/f53024b1-b6f5-4ece-9786-bcdfac818468" />
+
+
+As seen for the table provided above, we did not reach our exact target distance, however, we were able to shoot below and above our target distance which we can use code to analyze and bracket until we reach 95 inches.
+
+## Linear Regression
+A linear regression model was fitted to estimate how changing each factor affected launch distance.
+
+The regression output is:
+
+<img width="563" height="344" alt="Screenshot 2026-12-07 100449" src="https://github.com/user-attachments/assets/bc6686ea-09c7-441d-8e95-1d7760b85fed" />
+
+where:
+
+(A) = coded Hook Position
+(B) = coded Stop Angle
+(C) = coded Tension Pin
+(\hat{y}) = predicted launch distance in inches
+The factors were coded as -1 and +1. For coded variables, the estimated effect of changing from the low setting to the high setting is twice the coefficient.
+
+Factor	Setting Change	Estimated Effect
+Hook Position (A)	#5 → #1	+18.83 inches
+Stop Angle (B)	#6 → #3	+17.50 inches
+Tension Pin (C)	#4 → #1	+82.83 inches
+Changing Hook Position from #5 to #1 increased the estimated distance by 18.83 inches. Changing Stop Angle from #6 to #3 increased the estimated distance by 17.50 inches. Changing Tension Pin from #4 to #1 increased the estimated distance by 82.83 inches.
+
+Tension had approximately 4.4 times the estimated effect of Hook Position and 4.7 times the estimated effect of Stop Angle.
+
+## ANOVA
+<img width="581" height="146" alt="Screenshot 2026-12-07 100507" src="https://github.com/user-attachments/assets/c4c7e491-635b-453c-89ef-74e36a59bdc0" />
+
+
+ANOVA was used to determine whether the estimated factor effects were statistically significant.
+
+For each factor:
+
+The null hypothesis states that the factor effect equals zero.
+The alternative hypothesis states that the factor effect does not equal zero.
+At a significance level of (\alpha=0.05):
+
+Factor	F-value	P-value	Decision
+Hook Position (A)	107.30	(6.52\times10^{-6})	Reject (H_0)
+Stop Angle (B)	92.65	(1.13\times10^{-5})	Reject (H_0)
+Tension Pin (C)	2075.71	(5.95\times10^{-11})	Reject (H_0)
+All three p-values were below 0.05. Therefore, Hook Position, Stop Angle, and Tension Pin each had a statistically significant effect on launch distance.
+
+Tension Pin had the largest F-value, providing the strongest statistical evidence of an effect.
+
+## Percentage Contribution
+
+<img width="830" height="527" alt="Screenshot 2026-12-07 101454" src="https://github.com/user-attachments/assets/d7733d9e-3d8c-446a-bfb6-6e6753f744aa" />
+
+Source	Percentage Contribution
+Tension Pin	90.89%
+Hook Position	4.70%
+Stop Angle	4.06%
+Residual Error	0.35%
+Although all three factor effects were statistically significant, they were not equally important. The tension-associated effect accounted for approximately 90.89% of the observed variation in projectile distance.
+
+Therefore, Tension Pin was the strongest candidate for further investigation during the targeting phase.
+
+## Regression Model Fit
+Model Statistic	Value
+Multiple (R^2)	99.65%
+Adjusted (R^2)	99.52%
+Residual Standard Error	3.149 inches
+Overall Model P-value	(3.701\times10^{-10})
+The regression model explained 99.65% of the observed variation in distance, and the residual standard error was 3.149 inches.
+
+However, the model fits the means of the four tested treatment combinations. A high (R^2) does not guarantee accurate predictions for untested combinations or intermediate settings.
+
+## Results by Treatment Combination
+Combination	Hook Position	Stop Angle	Tension Pin	Average Distance
+a	#1	#6	#4	72 inches
+b	#5	#3	#4	70.67 inches
+c	#5	#6	#1	136 inches
+abc	#1	#3	#1	172.33 inches
+Treatment a produced an average distance of 72 inches. It was 23 inches away from the 95-inch target.
+
+## Discussion
+All three estimated effects were statistically significant at (\alpha=0.05).
+
+Changing Hook Position from #5 to #1 was associated with an estimated 18.83-inch increase in distance.
+Changing Stop Angle from #6 to #3 was associated with an estimated 17.50-inch increase in distance.
+Changing Tension Pin from #4 to #1 was associated with an estimated 82.83-inch increase in distance.
+The tension-associated effect accounted for 90.89% of the observed variation.
+The regression model explained 99.65% of the observed variation.
+Targeting Recommendation
+Tension Pin should be prioritized during the targeting phase because it demonstrated the largest estimated effect on projectile distance.
+
+A targeting experiment should begin with treatment a:
+
+Variable	Recommended Starting Setting
+Hook Position	#1
+Stop Angle	#6
+Tension Pin	#4
+Hook Position and Stop Angle should remain constant while intermediate Tension Pin settings are investigated.
+
+Treatment a produced an average distance of 72 inches, so it was 23 inches away from the 95-inch target. The proposed follow-up experiment is intended to identify an intermediate setting that reaches or more closely approaches 95 inches. It is not guaranteed that an intermediate setting will hit the target exactly.
+
+Aliasing Limitation
+Because the experiment was a (2^{3-1}) fractional factorial design, the main effects were confounded with two-factor interactions:
+
+Main Effect	Aliased Interaction
+A: Hook Position	BC: Stop Angle × Tension Pin
+B: Stop Angle	AC: Hook Position × Tension Pin
+C: Tension Pin	AB: Hook Position × Stop Angle
+Therefore, it cannot be determined whether an observed effect was caused solely by a main factor or by an aliased interaction.
+
+The 90.89% tension-associated contribution could be attributed to Tension Pin, the Hook × Stop interaction, or a combination of both.
+
+This recommendation assumes that two-factor interactions are relatively small compared with the main effects. Further experimentation is needed to separate the main effects from the two-factor interactions.
+
+## Conclusion
+The Statapult screening experiment showed that Hook Position, Stop Angle, and Tension Pin significantly affected projectile distance. The estimated effects from changing the low setting to the high setting were 18.83 inches for Hook Position, 17.50 inches for Stop Angle, and 82.83 inches for Tension Pin.
+
+Tension Pin had the largest estimated effect and accounted for 90.89% of the observed variation. The regression model explained 99.65% of the observed variation and had a residual standard error of 3.149 inches.
+
+Treatment a—with Hook Position #1, Stop Angle #6, and Tension Pin #4—produced an average launch distance of 72 inches. This was 23 inches from the 95-inch target and was the closest tested treatment identified in the analysis.
+
+Therefore, Tension Pin should be prioritized in the targeting phase. A follow-up experiment should hold Hook Position and Stop Angle constant while testing intermediate Tension Pin settings. Additional experimentation would also help resolve the confounding between the main effects and two-factor interactions.
+
+## Retesting Results
+
+Appendix: R Code
+R
+# Linear regression
+model <- lm(Distance ~ A + B + C, data = df_effects)
+summary(model)
+
+# Estimated low-to-high effects
+effects <- 2 * coef(model)[c("A", "B", "C")]
+effects
+R
+# ANOVA
+anova_model <- aov(Distance ~ A + B + C, data = df_effects)
+summary(anova_model)
+R
+# Percentage contribution
+anova_table <- anova(model)
+
+contribution <- data.frame(
+  Term = rownames(anova_table),
+  Sum_Sq = anova_table[["Sum Sq"]],
+  Contribution_Percent =
+    100 * anova_table[["Sum Sq"]] / sum(anova_table[["Sum Sq"]])
+)
+
+contribution
+
+
+
+
+
