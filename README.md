@@ -204,21 +204,23 @@ Although all three factor effects were statistically significant, they were not 
 Therefore, Tension Pin was the strongest candidate for further investigation during the targeting phase.
 
 ## Regression Model Fit
-Model Statistic	Value
-Multiple (R^2)	99.65%
-Adjusted (R^2)	99.52%
-Residual Standard Error	3.149 inches
-Overall Model P-value	(3.701\times10^{-10})
+<img width="548" height="56" alt="Screenshot 2026-12-07 101742" src="https://github.com/user-attachments/assets/dbbe75d3-4016-41db-a1b4-10634f72ce01" />
+
+
 The regression model explained 99.65% of the observed variation in distance, and the residual standard error was 3.149 inches.
 
 However, the model fits the means of the four tested treatment combinations. A high (R^2) does not guarantee accurate predictions for untested combinations or intermediate settings.
 
 ## Results by Treatment Combination
 Combination	Hook Position	Stop Angle	Tension Pin	Average Distance
-a	#1	#6	#4	72 inches
-b	#5	#3	#4	70.67 inches
-c	#5	#6	#1	136 inches
-abc	#1	#3	#1	172.33 inches
+
+| Factors | Hook Position | Stop Angle | Tension Pin | Average |
+|:--:|:---:|:---:|:---:|:---:|
+| a |	#1	| #6	|#4	|72 inches|
+| b |	#5	| #3	| #4 |70.67 inches|
+| c	| #5	| #6	| #1 |136 inches|
+|abc| #1 |	#3	| #1	|172.33 inches|
+
 Treatment a produced an average distance of 72 inches. It was 23 inches away from the 95-inch target.
 
 ## Discussion
