@@ -123,4 +123,22 @@ Before testing begins, the Hook Position, Stop Angle, Tension Pin, Arm Angle, an
 
 The average launch distance for each factor combination will be calculated and compared with the 95-inch target distance. This comparison will identify which combination most closely reaches the target and indicate which factor settings should be examined in future trials.
 
+## Testing Results
+
+### Testing Results
+
+| Random Order | Run | Hook Position | Stop Angle | Tension Pin | Observation |
+|---:|:---:|:---:|:---:|:---:|---:|
+| 1 | c | #5 | #6 | #1 | 134 in |
+| 2 | b | #5 | #3 | #4 | 73 in |
+| 3 | abc | #1 | #3 | #1 | 169 in |
+| 4 | b | #5 | #3 | #4 | 70 in |
+| 5 | b | #5 | #3 | #4 | 69 in |
+| 6 | a | #1 | #6 | #4 | 69 in |
+| 7 | a | #1 | #6 | #4 | 70 in |
+| 8 | c | #5 | #6 | #1 | 135 in |
+| 9 | abc | #1 | #3 | #1 | 175 in |
+| 10 | abc | #1 | #3 | #1 | 173 in |
+| 11 | a | #1 | #6 | #4 | 77 in |
+| 12 | c | #5 | #6 | #1 | 139 in |
 
