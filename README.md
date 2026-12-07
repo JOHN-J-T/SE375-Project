@@ -157,15 +157,23 @@ The regression output is:
 where:
 
 (A) = coded Hook Position
+
 (B) = coded Stop Angle
+
 (C) = coded Tension Pin
+
 (\hat{y}) = predicted launch distance in inches
+
 The factors were coded as -1 and +1. For coded variables, the estimated effect of changing from the low setting to the high setting is twice the coefficient.
 
 Factor	Setting Change	Estimated Effect
+
 Hook Position (A)	#5 → #1	+18.83 inches
+
 Stop Angle (B)	#6 → #3	+17.50 inches
+
 Tension Pin (C)	#4 → #1	+82.83 inches
+
 Changing Hook Position from #5 to #1 increased the estimated distance by 18.83 inches. Changing Stop Angle from #6 to #3 increased the estimated distance by 17.50 inches. Changing Tension Pin from #4 to #1 increased the estimated distance by 82.83 inches.
 
 Tension had approximately 4.4 times the estimated effect of Hook Position and 4.7 times the estimated effect of Stop Angle.
@@ -198,10 +206,15 @@ Tension Pin had the largest F-value, providing the strongest statistical evidenc
 <img width="830" height="527" alt="Screenshot 2026-12-07 101454" src="https://github.com/user-attachments/assets/d7733d9e-3d8c-446a-bfb6-6e6753f744aa" />
 
 Source	Percentage Contribution
+
 Tension Pin	90.89%
+
 Hook Position	4.70%
+
 Stop Angle	4.06%
+
 Residual Error	0.35%
+
 Although all three factor effects were statistically significant, they were not equally important. The tension-associated effect accounted for approximately 90.89% of the observed variation in projectile distance.
 
 Therefore, Tension Pin was the strongest candidate for further investigation during the targeting phase.
@@ -230,19 +243,29 @@ Treatment a produced an average distance of 72 inches. It was 23 inches away fro
 All three estimated effects were statistically significant at (\alpha=0.05).
 
 Changing Hook Position from #5 to #1 was associated with an estimated 18.83-inch increase in distance.
+
 Changing Stop Angle from #6 to #3 was associated with an estimated 17.50-inch increase in distance.
+
 Changing Tension Pin from #4 to #1 was associated with an estimated 82.83-inch increase in distance.
+
 The tension-associated effect accounted for 90.89% of the observed variation.
+
 The regression model explained 99.65% of the observed variation.
-Targeting Recommendation
+
+## Targeting Recommendation
+
 Tension Pin should be prioritized during the targeting phase because it demonstrated the largest estimated effect on projectile distance.
 
 A targeting experiment should begin with treatment a:
 
 Variable	Recommended Starting Setting
+
 Hook Position	#1
+
 Stop Angle	#6
+
 Tension Pin	#4
+
 Hook Position and Stop Angle should remain constant while intermediate Tension Pin settings are investigated.
 
 Treatment a produced an average distance of 72 inches, so it was 23 inches away from the 95-inch target. The proposed follow-up experiment is intended to identify an intermediate setting that reaches or more closely approaches 95 inches. It is not guaranteed that an intermediate setting will hit the target exactly.
@@ -251,9 +274,13 @@ Aliasing Limitation
 Because the experiment was a (2^{3-1}) fractional factorial design, the main effects were confounded with two-factor interactions:
 
 Main Effect	Aliased Interaction
+
 A: Hook Position	BC: Stop Angle × Tension Pin
+
 B: Stop Angle	AC: Hook Position × Tension Pin
+
 C: Tension Pin	AB: Hook Position × Stop Angle
+
 Therefore, it cannot be determined whether an observed effect was caused solely by a main factor or by an aliased interaction.
 
 The 90.89% tension-associated contribution could be attributed to Tension Pin, the Hook × Stop interaction, or a combination of both.
