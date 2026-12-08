@@ -193,9 +193,9 @@ At a significance level of (alpha=0.05):
 Factor	F-value	P-value	Decision
 | Factor | F-value | P-value | Decision |
 |---|---:|---:|---|
-| Hook Position (A) | 107.30 | \(6.52*10^{-6}\) | Reject (H_0) |
-| Stop Angle (B) | 92.65 | \(1.13*10^{-5}\) | Reject (H_0) |
-| Tension Pin (C) | 2075.71 | \(5.95*10^{-11}\) | Reject (H_0) |
+| Hook Position (A) | 107.30 | (6.52*10^-6) | Reject (H_0) |
+| Stop Angle (B) | 92.65 | (1.13*10^-5) | Reject (H_0) |
+| Tension Pin (C) | 2075.71 | (5.95*10^-11) | Reject (H_0) |
 
 All three p-values were below 0.05. Therefore, Hook Position, Stop Angle, and Tension Pin each had a statistically significant effect on launch distance.
 
