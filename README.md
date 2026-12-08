@@ -162,7 +162,7 @@ where:
 
 (C) = coded Tension Pin
 
-(\hat{y}) = predicted launch distance in inches
+(y) = predicted launch distance in inches
 
 The factors were coded as -1 and +1. For coded variables, the estimated effect of changing from the low setting to the high setting is twice the coefficient.
 
@@ -188,14 +188,14 @@ For each factor:
 
 The null hypothesis states that the factor effect equals zero.
 The alternative hypothesis states that the factor effect does not equal zero.
-At a significance level of (\alpha=0.05):
+At a significance level of (alpha=0.05):
 
 Factor	F-value	P-value	Decision
 | Factor | F-value | P-value | Decision |
 |---|---:|---:|---|
-| Hook Position (A) | 107.30 | \(6.52\times10^{-6}\) | Reject \(H_0\) |
-| Stop Angle (B) | 92.65 | \(1.13\times10^{-5}\) | Reject \(H_0\) |
-| Tension Pin (C) | 2075.71 | \(5.95\times10^{-11}\) | Reject \(H_0\) |
+| Hook Position (A) | 107.30 | \(6.52*10^{-6}\) | Reject (H_0) |
+| Stop Angle (B) | 92.65 | \(1.13*10^{-5}\) | Reject (H_0) |
+| Tension Pin (C) | 2075.71 | \(5.95*10^{-11}\) | Reject (H_0) |
 
 All three p-values were below 0.05. Therefore, Hook Position, Stop Angle, and Tension Pin each had a statistically significant effect on launch distance.
 
@@ -240,7 +240,7 @@ Combination	Hook Position	Stop Angle	Tension Pin	Average Distance
 Treatment a produced an average distance of 72 inches. It was 23 inches away from the 95-inch target.
 
 ## Discussion
-All three estimated effects were statistically significant at (\alpha=0.05).
+All three estimated effects were statistically significant at (alpha=0.05).
 
 Changing Hook Position from #5 to #1 was associated with an estimated 18.83-inch increase in distance.
 
@@ -266,12 +266,12 @@ Stop Angle	#6
 
 Tension Pin	#4
 
-Hook Position and Stop Angle should remain constant while intermediate Tension Pin settings are investigated.
+Tension Pin should remain constant while intermediate Hook Position and Stop Angle settings are investigated.
 
 Treatment a produced an average distance of 72 inches, so it was 23 inches away from the 95-inch target. The proposed follow-up experiment is intended to identify an intermediate setting that reaches or more closely approaches 95 inches. It is not guaranteed that an intermediate setting will hit the target exactly.
 
 Aliasing Limitation
-Because the experiment was a (2^{3-1}) fractional factorial design, the main effects were confounded with two-factor interactions:
+Because the experiment was a fractional factorial design, the main effects were confounded with two-factor interactions:
 
 Main Effect	Aliased Interaction
 
