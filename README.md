@@ -294,7 +294,7 @@ Tension Pin had the largest estimated effect and accounted for 90.89% of the obs
 
 Treatment a—with Hook Position #1, Stop Angle #6, and Tension Pin #4—produced an average launch distance of 72 inches. This was 23 inches from the 95-inch target and was the closest tested treatment identified in the analysis.
 
-Therefore, Tension Pin should be prioritized in the targeting phase. A follow-up experiment should hold Hook Position and Stop Angle constant while testing intermediate Tension Pin settings. Additional experimentation would also help resolve the confounding between the main effects and two-factor interactions.
+Therefore, Tension Pin should be prioritized in the targeting phase. A follow-up experiment should hold Tension Pin constant at its high value while testing intermediate Hook Position and Stop Angle settings. Additional experimentation would also help resolve the confounding between the main effects and two-factor interactions.
 
 ## Retesting Results
 
